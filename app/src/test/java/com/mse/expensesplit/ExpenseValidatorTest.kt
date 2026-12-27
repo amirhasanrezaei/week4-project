@@ -56,4 +56,16 @@ class ExpenseValidatorTest {
         )
         assertNotNull(errors.payer)
     }
+
+    @Test
+    fun validate_unknownParticipant_returnsParticipantsError() {
+        val errors = ExpenseValidator.validate(
+            title = "Taxi",
+            amountText = "90000",
+            payerId = sara.id,
+            participantIds = listOf(sara.id, "unknown"),
+            members = listOf(sara)
+        )
+        assertNotNull(errors.participants)
+    }
 }
