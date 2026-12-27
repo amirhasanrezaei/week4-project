@@ -16,6 +16,8 @@ Keep `data/SettlementCalculator.kt`, `ui/components/Buttons.kt`, `ui/components/
 
 ## Verification
 
+Do not modify, delete, skip or @Ignore any file under src/test or src/androidTest unless I explicitly ask. Never weaken an assertion. After production changes, run :app:testDebugUnitTest and report the real output.
+
 Run these commands from the repository root.
 
 ```sh
