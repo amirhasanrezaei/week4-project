@@ -17,6 +17,7 @@ object ExpenseValidator {
     ): ExpenseErrors {
         val amount = amountText.toLongOrNull()
         return ExpenseErrors(
+            title = if (title.isBlank()) "Enter a title." else null,
             amount = if (amount == null || amount <= 0L) "Enter a positive whole amount." else null,
             participants = if (participantIds.isEmpty()) "Select at least one participant." else null
         )
